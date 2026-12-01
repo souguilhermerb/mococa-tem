@@ -1,6 +1,28 @@
 {
- "atualizado": "2026-11-30T12:12:55-03:00",
+ "atualizado": "2026-12-01T03:42:37-03:00",
  "noticias": [
+  {
+   "id": "f825696503",
+   "titulo": "Festival de orquídeas será realizado em Mococa em dezembro",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/festival-de-orquideas-sera-realizado-em-mococa-em-dezembro/",
+   "data": "2026-12-01",
+   "auto": true
+  },
+  {
+   "id": "c12c85f4fe",
+   "titulo": "Sul de Minas confirma primeiros casos de Mpox em 2026 em Poços de Caldas e Lavras",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/sul-de-minas-confirma-primeiros-casos-de-mpox-em-2026-em-pocos-de-caldas-e-lavras/",
+   "data": "2026-11-30",
+   "auto": true
+  },
   {
    "id": "1788758be2",
    "titulo": "Iago Lipi no Ypiranga: volante tem 22 anos",
@@ -384,28 +406,6 @@
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/resultado-da-votacao-em-mococa-no-2o-turno-de-2026/",
    "data": "2026-11-01",
-   "auto": true
-  },
-  {
-   "id": "fe101198c4",
-   "titulo": "Resultado da votação em Mococa: EE Barão no 2º turno",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/resultado-da-votacao-em-mococa-ee-barao-no-2o-turno/",
-   "data": "2026-10-31",
-   "auto": true
-  },
-  {
-   "id": "33cb882730",
-   "titulo": "Boiada dente de leite chega a 21,5 arrobas em Mococa",
-   "resumo": "",
-   "categoria": "Economia e emprego",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/boiada-dente-de-leite-chega-a-215-arrobas-em-mococa/",
-   "data": "2026-10-31",
    "auto": true
   }
  ]
