@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T03:42:37-03:00",
+ "atualizado": "2026-12-02T01:17:51-03:00",
  "noticias": [
   {
    "id": "f825696503",
@@ -395,17 +395,6 @@
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/rota-mogiana-assume-520-km-de-rodovias-em-sp-com-previsao-de-r-94-bilhoes-em-investimentos/",
    "data": "2026-11-02",
-   "auto": true
-  },
-  {
-   "id": "6146cebc20",
-   "titulo": "Resultado da votação em Mococa no 2º turno de 2026",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/resultado-da-votacao-em-mococa-no-2o-turno-de-2026/",
-   "data": "2026-11-01",
    "auto": true
   }
  ]
