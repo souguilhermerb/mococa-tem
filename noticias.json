@@ -1,6 +1,28 @@
 {
- "atualizado": "2026-12-03T01:49:50-03:00",
+ "atualizado": "2026-12-04T02:51:07-03:00",
  "noticias": [
+  {
+   "id": "c976ae28f9",
+   "titulo": "Direcionamento de licitação leva ex-prefeito à condenação",
+   "resumo": "",
+   "categoria": "Prefeitura e política",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/direcionamento-de-licitacao-leva-ex-prefeito-a-condenacao/",
+   "data": "2026-12-04",
+   "auto": true
+  },
+  {
+   "id": "3a290fe83c",
+   "titulo": "Passeio à Fazenda Buracão, em Mococa, será em janeiro",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/passeio-a-fazenda-buracao-em-mococa-sera-em-janeiro/",
+   "data": "2026-12-03",
+   "auto": true
+  },
   {
    "id": "f825696503",
    "titulo": "Festival de orquídeas será realizado em Mococa em dezembro",
@@ -340,39 +362,6 @@
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/capotamento-na-rodovia-mgc-491-em-varginha-deixa-uma-vitima-fatal-e-uma-ferida/",
    "data": "2026-11-04",
-   "auto": true
-  },
-  {
-   "id": "050968c633",
-   "titulo": "Natação Unisanta conquista oito medalhas no Chico Piscina",
-   "resumo": "",
-   "categoria": "Cultura, esporte e eventos",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/natacao-unisanta-conquista-oito-medalhas-no-chico-piscina/",
-   "data": "2026-11-03",
-   "auto": true
-  },
-  {
-   "id": "34e909d772",
-   "titulo": "Show gratuito de Rio Negro e Solimões será em Mococa",
-   "resumo": "",
-   "categoria": "Cultura, esporte e eventos",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/show-gratuito-de-rio-negro-e-solimoes-sera-em-mococa/",
-   "data": "2026-11-03",
-   "auto": true
-  },
-  {
-   "id": "dad5b4d0aa",
-   "titulo": "Profissionais de enfermagem do interior de SP ganham posto do Coren-SP no Poupatempo de São José do Rio Pardo",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/profissionais-de-enfermagem-do-interior-de-sp-ganham-posto-do-coren-sp-no-poupatempo-de-sao-jose-do-rio-pardo/",
-   "data": "2026-11-03",
    "auto": true
   }
  ]
