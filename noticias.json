@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T11:12:13-03:00",
+ "atualizado": "2026-12-05T19:15:21-03:00",
  "noticias": [
   {
    "id": "9d1764d62a",
@@ -9,6 +9,105 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-indica-maxima-de-28c/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "c160e1144b",
+   "titulo": "Daiane Aparecida Brito – Salão de Beleza",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/daiane-aparecida-brito-salao-de-beleza/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "e2d2f07771",
+   "titulo": "Combea",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/combea/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "c08b840108",
+   "titulo": "Francisco Pereira Lima Cunali – Odontológicos",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/francisco-pereira-lima-cunali-odontologicos/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "9c3f317bf5",
+   "titulo": "Neusa Campiotti Donato – Transporte",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/neusa-campiotti-donato-transporte/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "801b6127a0",
+   "titulo": "Jmd Empreendimentos",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/jmd-empreendimentos/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "c36b9ed4c5",
+   "titulo": "Zilda Alves de Oliveira – Lanchonetes",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/zilda-alves-de-oliveira-lanchonetes/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "543098b286",
+   "titulo": "Luciana Aparecida Justi Massu de Roque – Indústrias Têxteis",
+   "resumo": "",
+   "categoria": "Economia e emprego",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/luciana-aparecida-justi-massu-de-roque-industrias-texteis/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "b651e9f10d",
+   "titulo": "Acqua Limpe",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/acqua-limpe/",
+   "data": "2026-12-05",
+   "auto": true
+  },
+  {
+   "id": "92142bde92",
+   "titulo": "Wm Eletrônica",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/wm-eletronica/",
    "data": "2026-12-05",
    "auto": true
   },
