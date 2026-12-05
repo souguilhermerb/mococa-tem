@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-05T01:13:29-03:00",
+ "atualizado": "2026-12-05T11:12:13-03:00",
  "noticias": [
+  {
+   "id": "9d1764d62a",
+   "titulo": "Previsão do tempo em Mococa indica máxima de 28°C",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-indica-maxima-de-28c/",
+   "data": "2026-12-05",
+   "auto": true
+  },
   {
    "id": "c976ae28f9",
    "titulo": "Direcionamento de licitação leva ex-prefeito à condenação",
