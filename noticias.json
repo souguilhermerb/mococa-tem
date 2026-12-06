@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T19:15:21-03:00",
+ "atualizado": "2026-12-06T00:52:05-03:00",
  "noticias": [
   {
    "id": "9d1764d62a",
@@ -428,28 +428,6 @@
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/caso-fran-do-miojo-justica-mantem-prisao-de-casal-suspeito-de-aplicar-golpe-milionario-em-mococa/",
    "data": "2026-11-06",
-   "auto": true
-  },
-  {
-   "id": "a97b33f281",
-   "titulo": "Cido Espanha prefeito 2012: candidatura em Mococa",
-   "resumo": "",
-   "categoria": "Prefeitura e política",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/cido-espanha-prefeito-2012-candidatura-em-mococa/",
-   "data": "2026-11-05",
-   "auto": true
-  },
-  {
-   "id": "d5960eb333",
-   "titulo": "Posto do Coren-SP será inaugurado em São José do Rio Pardo",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/posto-do-coren-sp-sera-inaugurado-em-sao-jose-do-rio-pardo/",
-   "data": "2026-11-05",
    "auto": true
   }
  ]
