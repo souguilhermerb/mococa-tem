@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-06T00:52:05-03:00",
+ "atualizado": "2026-12-06T10:15:24-03:00",
  "noticias": [
+  {
+   "id": "93b565314e",
+   "titulo": "Receitas particulares em Mococa: Justiça determina aceitação",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/receitas-particulares-em-mococa-justica-determina-aceitacao/",
+   "data": "2026-12-06",
+   "auto": true
+  },
   {
    "id": "9d1764d62a",
    "titulo": "Previsão do tempo em Mococa indica máxima de 28°C",
