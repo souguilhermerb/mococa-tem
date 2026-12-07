@@ -1,6 +1,105 @@
 {
- "atualizado": "2026-12-07T00:19:16-03:00",
+ "atualizado": "2026-12-07T12:02:10-03:00",
  "noticias": [
+  {
+   "id": "c043016cc0",
+   "titulo": "Neilda Transportes",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/neilda-transportes/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "7f3eedf00f",
+   "titulo": "Tumbpd",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/tumbpd/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "2a72e2d16d",
+   "titulo": "H R Farma",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/h-r-farma/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "4e2463e1aa",
+   "titulo": "Eletrocor Ltda",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/eletrocor-ltda/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "4bf1a33d31",
+   "titulo": "Br Test+",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/br-test/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "acd5e61520",
+   "titulo": "Ca Servico Administrativo",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/ca-servico-administrativo/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "78bc07e66b",
+   "titulo": "Auto Posto Petromoc",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/auto-posto-petromoc/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "8cd23218d5",
+   "titulo": "Sjc Associados",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/sjc-associados/",
+   "data": "2026-12-07",
+   "auto": true
+  },
+  {
+   "id": "279d811532",
+   "titulo": "Jsclin",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/empresas/jsclin/",
+   "data": "2026-12-07",
+   "auto": true
+  },
   {
    "id": "93b565314e",
    "titulo": "Receitas particulares em Mococa: Justiça determina aceitação",
