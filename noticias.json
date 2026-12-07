@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T18:46:20-03:00",
+ "atualizado": "2026-12-07T00:19:16-03:00",
  "noticias": [
   {
    "id": "93b565314e",
@@ -406,39 +406,6 @@
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/11/08/com-contas-no-vermelho-ha-3-anos-cidade-do-interior-de-sp-sofre-com-buracos-e-salarios-atrasados.ghtml",
    "data": "2026-11-08",
-   "auto": true
-  },
-  {
-   "id": "bd738d1430",
-   "titulo": "Déficit em Mococa: servidores relatam atrasos nos salários",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/deficit-em-mococa-servidores-relatam-atrasos-nos-salarios/",
-   "data": "2026-11-06",
-   "auto": true
-  },
-  {
-   "id": "7a4d2dc6c2",
-   "titulo": "Mococa tem déficit há 3 anos, buracos e salários atrasados",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/mococa-tem-deficit-ha-3-anos-buracos-e-salarios-atrasados/",
-   "data": "2026-11-06",
-   "auto": true
-  },
-  {
-   "id": "6f68725e9b",
-   "titulo": "Caso “Fran do Miojo”: Justiça mantém prisão de casal suspeito de aplicar golpe milionário em Mococa",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/caso-fran-do-miojo-justica-mantem-prisao-de-casal-suspeito-de-aplicar-golpe-milionario-em-mococa/",
-   "data": "2026-11-06",
    "auto": true
   }
  ]
