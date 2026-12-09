@@ -1,6 +1,28 @@
 {
- "atualizado": "2026-12-08T13:33:08-03:00",
+ "atualizado": "2026-12-08T23:29:46-03:00",
  "noticias": [
+  {
+   "id": "4985440bbb",
+   "titulo": "Depois de breve trégua, chuva volta a ganhar intensidade nas regiões de Campinas e Piracicaba; veja previsão",
+   "resumo": "",
+   "categoria": "Cultura, esporte e eventos",
+   "escopo": "Região",
+   "fonte": "g1 Campinas e região",
+   "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/depois-de-breve-tregua-chuva-volta-a-ganhar-intensidade-nas-regioes-de-campinas-e-piracicaba.ghtml",
+   "data": "2026-12-08",
+   "auto": true
+  },
+  {
+   "id": "648fdbe70e",
+   "titulo": "Cidade do interior de SP registra 118 atendimentos por suspeita de sarna humana em uma semana",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/08/cidade-do-interior-de-sp-registra-118-atendimentos-por-suspeita-de-sarna-humana-em-uma-semana.ghtml",
+   "data": "2026-12-08",
+   "auto": true
+  },
   {
    "id": "c043016cc0",
    "titulo": "Neilda Transportes",
@@ -483,28 +505,6 @@
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/deficit-orcamentario-em-mococa-afeta-ruas-e-servidores/",
    "data": "2026-11-09",
-   "auto": true
-  },
-  {
-   "id": "485a6b54fc",
-   "titulo": "Enem 2026: prova reúne 34,2 mil candidatos em São Carlos, Araraquara e região neste domingo",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/11/08/enem-2026-prova-reune-342-mil-candidatos-em-sao-carlos-araraquara-e-regiao-neste-domingo.ghtml",
-   "data": "2026-11-08",
-   "auto": true
-  },
-  {
-   "id": "c762dfa2c2",
-   "titulo": "Com contas no vermelho há 3 anos, cidade do interior de SP sofre com buracos e salários atrasados",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Mococa",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/11/08/com-contas-no-vermelho-ha-3-anos-cidade-do-interior-de-sp-sofre-com-buracos-e-salarios-atrasados.ghtml",
-   "data": "2026-11-08",
    "auto": true
   }
  ]
