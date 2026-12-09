@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-08T23:29:46-03:00",
+ "atualizado": "2026-12-09T13:24:47-03:00",
  "noticias": [
+  {
+   "id": "00d949404a",
+   "titulo": "Brasileiro registra primeiras imagens do bagre-cego em ambiente natural, em caverna do Petar (SP)",
+   "resumo": "",
+   "categoria": "Cultura, esporte e eventos",
+   "escopo": "Região",
+   "fonte": "g1 Campinas e região",
+   "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/09/brasileiro-registra-primeiras-imagens-do-bagre-cego-em-ambiente-natural-em-caverna-do-petar-sp.ghtml",
+   "data": "2026-12-09",
+   "auto": true
+  },
   {
    "id": "4985440bbb",
    "titulo": "Depois de breve trégua, chuva volta a ganhar intensidade nas regiões de Campinas e Piracicaba; veja previsão",
