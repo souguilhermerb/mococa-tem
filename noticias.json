@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:24:47-03:00",
+ "atualizado": "2026-12-10T03:46:30-03:00",
  "noticias": [
   {
    "id": "00d949404a",
@@ -494,28 +494,6 @@
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/erro-medico-apos-picada-de-cascavel-gera-indenizacao/",
    "data": "2026-11-11",
-   "auto": true
-  },
-  {
-   "id": "f84db29cbe",
-   "titulo": "Déficit orçamentário atinge Mococa e cidades da região",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/deficit-orcamentario-atinge-mococa-e-cidades-da-regiao/",
-   "data": "2026-11-09",
-   "auto": true
-  },
-  {
-   "id": "11923e42b1",
-   "titulo": "Déficit orçamentário em Mococa afeta ruas e servidores",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/deficit-orcamentario-em-mococa-afeta-ruas-e-servidores/",
-   "data": "2026-11-09",
    "auto": true
   }
  ]
