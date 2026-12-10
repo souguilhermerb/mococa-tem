@@ -1,6 +1,28 @@
 {
- "atualizado": "2026-12-10T03:46:30-03:00",
+ "atualizado": "2026-12-10T20:58:40-03:00",
  "noticias": [
+  {
+   "id": "75fda4442c",
+   "titulo": "Jazz, chorinho e rock: festival gratuito celebra música instrumental em Araraquara",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/10/jazz-chorinho-e-rock-festival-gratuito-celebra-musica-instrumental-em-araraquara.ghtml",
+   "data": "2026-12-10",
+   "auto": true
+  },
+  {
+   "id": "183c48f5c3",
+   "titulo": "GCM de Rio Pardo captura homem condenado a 15 anos de prisão no Centro após alerta da Muralha Paulista",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/gcm-de-rio-pardo-captura-homem-condenado-a-15-anos-de-prisao-no-centro-apos-alerta-da-muralha-paulista/",
+   "data": "2026-12-10",
+   "auto": true
+  },
   {
    "id": "00d949404a",
    "titulo": "Brasileiro registra primeiras imagens do bagre-cego em ambiente natural, em caverna do Petar (SP)",
