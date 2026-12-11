@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-10T20:58:40-03:00",
+ "atualizado": "2026-12-11T11:54:06-03:00",
  "noticias": [
+  {
+   "id": "bbff813b98",
+   "titulo": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/prefeitura-abre-concurso-com-46-vagas-e-salarios-de-ate-r-46-mil-no-interior-de-sp.ghtml",
+   "data": "2026-12-11",
+   "auto": true
+  },
   {
    "id": "75fda4442c",
    "titulo": "Jazz, chorinho e rock: festival gratuito celebra música instrumental em Araraquara",
