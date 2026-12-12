@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T11:54:06-03:00",
+ "atualizado": "2026-12-12T04:37:34-03:00",
  "noticias": [
   {
    "id": "bbff813b98",
@@ -9,6 +9,17 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/prefeitura-abre-concurso-com-46-vagas-e-salarios-de-ate-r-46-mil-no-interior-de-sp.ghtml",
+   "data": "2026-12-11",
+   "auto": true
+  },
+  {
+   "id": "98eb3bc3ca",
+   "titulo": "Corpo de jovem de 18 anos que salvou duas pessoas de afogamento é encontrado no Rio Capivari",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/corpo-de-jovem-de-18-anos-que-salvou-duas-pessoas-de-afogamento-e-encontrado-no-rio-capivari/",
    "data": "2026-12-11",
    "auto": true
   },
@@ -516,17 +527,6 @@
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/terra-da-padroeira-reune-violeiros-e-duplas-sertanejas/",
    "data": "2026-11-12",
-   "auto": true
-  },
-  {
-   "id": "35bc3ffa17",
-   "titulo": "Erro médico após picada de cascavel gera indenização",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/erro-medico-apos-picada-de-cascavel-gera-indenizacao/",
-   "data": "2026-11-11",
    "auto": true
   }
  ]
