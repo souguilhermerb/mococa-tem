@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:58:22-03:00",
+ "atualizado": "2026-12-13T10:11:57-03:00",
  "noticias": [
   {
    "id": "bbff813b98",
@@ -516,17 +516,6 @@
    "fonte": "g1 Campinas e região",
    "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/11/13/parte-do-pantanal-entra-oficialmente-na-lista-de-areas-suscetiveis-a-desertificacao.ghtml",
    "data": "2026-11-13",
-   "auto": true
-  },
-  {
-   "id": "90dbba2f67",
-   "titulo": "Terra da Padroeira reúne violeiros e duplas sertanejas",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/terra-da-padroeira-reune-violeiros-e-duplas-sertanejas/",
-   "data": "2026-11-12",
    "auto": true
   }
  ]
