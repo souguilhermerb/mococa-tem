@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-14T01:58:24-03:00",
+ "atualizado": "2026-12-14T19:18:53-03:00",
  "noticias": [
+  {
+   "id": "e9f535c20f",
+   "titulo": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/pedagio-da-sp-318-fica-mais-caro-a-partir-de-segunda-feira-no-interior-de-sp.ghtml",
+   "data": "2026-12-14",
+   "auto": true
+  },
   {
    "id": "bbff813b98",
    "titulo": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
