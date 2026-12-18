@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T02:04:26-03:00",
+ "atualizado": "2026-12-18T08:11:26-03:00",
  "noticias": [
   {
    "id": "09d16ee52b",
@@ -64,6 +64,50 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-aguai-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "27b8afbf4b",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "269d1deefd",
+   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "0706520930",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "3088b2add1",
+   "titulo": "Selo Sebrae de Referência destaca três municípios",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/selo-sebrae-de-referencia-destaca-tres-municipios/",
    "data": "2026-12-18",
    "auto": true
   },
