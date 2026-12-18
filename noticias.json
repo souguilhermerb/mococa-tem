@@ -1,6 +1,72 @@
 {
- "atualizado": "2026-12-17T20:32:15-03:00",
+ "atualizado": "2026-12-18T02:04:26-03:00",
  "noticias": [
+  {
+   "id": "09d16ee52b",
+   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-mococa-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "6ab8587cfe",
+   "titulo": "Previsão do tempo hoje para Itobi (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-itobi-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "0f621b27e9",
+   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-divinolandia-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "1869825632",
+   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-caconde-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "0c8e6dcaef",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-casa-branca-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
+  {
+   "id": "95b99bf64d",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-aguai-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-18",
+   "auto": true
+  },
   {
    "id": "5b6be04b32",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
@@ -769,28 +835,6 @@
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/rota-mogiana-estima-a-passagem-de-730-mil-veiculos-no-feriado-da-consciencia-negra/",
    "data": "2026-11-18",
-   "auto": true
-  },
-  {
-   "id": "1a2beafc71",
-   "titulo": "Prof. Rincon: candidatura a vereador em Mococa em 2016",
-   "resumo": "",
-   "categoria": "Prefeitura e política",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/prof-rincon-candidatura-a-vereador-em-mococa-em-2016/",
-   "data": "2026-11-17",
-   "auto": true
-  },
-  {
-   "id": "46bb9ab0ee",
-   "titulo": "MB Circo ministra oficina e apresenta espetáculo premiado em São José do Rio Pardo e Tapiratiba",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Região",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/mb-circo-ministra-oficina-e-apresenta-espetaculo-premiado-em-sao-jose-do-rio-pardo-e-tapiratiba/",
-   "data": "2026-11-17",
    "auto": true
   }
  ]
