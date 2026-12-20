@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T14:12:14-03:00",
+ "atualizado": "2026-12-20T18:27:35-03:00",
  "noticias": [
   {
    "id": "d75feb4597",
@@ -97,6 +97,17 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aguai-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-20",
+   "auto": true
+  },
+  {
+   "id": "dbfa48a388",
+   "titulo": "Buracos na Rua Rio Grande do Sul dificultam acesso a garagens",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/buracos-na-rua-rio-grande-do-sul-dificultam-acesso-a-garagens/",
    "data": "2026-12-20",
    "auto": true
   },
@@ -867,17 +878,6 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/empresas/francisco-pereira-lima-cunali-odontologicos/",
-   "data": "2026-12-05",
-   "auto": true
-  },
-  {
-   "id": "9c3f317bf5",
-   "titulo": "Neusa Campiotti Donato – Transporte",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/neusa-campiotti-donato-transporte/",
    "data": "2026-12-05",
    "auto": true
   }
