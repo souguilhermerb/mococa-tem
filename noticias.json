@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-20T22:09:30-03:00",
+ "atualizado": "2026-12-21T05:44:46-03:00",
  "noticias": [
+  {
+   "id": "dc327be049",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "ce38eb2bdc",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "4d2c905967",
+   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "6d0a4b7b2d",
+   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-mococa-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "44a0b5ed43",
+   "titulo": "Previsão do tempo hoje para Itobi (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itobi-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "d7e9d3493b",
+   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-divinolandia-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "34101550b4",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-casa-branca-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "2ffd20c33f",
+   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-caconde-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "3cc6061cb1",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aguai-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "08c254b9ee",
+   "titulo": "Rotas do Café de São Paulo ganham duas novas atrações",
+   "resumo": "",
+   "categoria": "Economia e emprego",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/rotas-do-cafe-de-sao-paulo-ganham-duas-novas-atracoes/",
+   "data": "2026-12-21",
+   "auto": true
+  },
   {
    "id": "d75feb4597",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
@@ -769,116 +879,6 @@
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/empresas/eletrocor-ltda/",
    "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "4bf1a33d31",
-   "titulo": "Br Test+",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/br-test/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "acd5e61520",
-   "titulo": "Ca Servico Administrativo",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/ca-servico-administrativo/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "78bc07e66b",
-   "titulo": "Auto Posto Petromoc",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/auto-posto-petromoc/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "8cd23218d5",
-   "titulo": "Sjc Associados",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/sjc-associados/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "279d811532",
-   "titulo": "Jsclin",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/jsclin/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "93b565314e",
-   "titulo": "Receitas particulares em Mococa: Justiça determina aceitação",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/receitas-particulares-em-mococa-justica-determina-aceitacao/",
-   "data": "2026-12-06",
-   "auto": true
-  },
-  {
-   "id": "9d1764d62a",
-   "titulo": "Previsão do tempo em Mococa indica máxima de 28°C",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-indica-maxima-de-28c/",
-   "data": "2026-12-05",
-   "auto": true
-  },
-  {
-   "id": "c160e1144b",
-   "titulo": "Daiane Aparecida Brito – Salão de Beleza",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/daiane-aparecida-brito-salao-de-beleza/",
-   "data": "2026-12-05",
-   "auto": true
-  },
-  {
-   "id": "e2d2f07771",
-   "titulo": "Combea",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/combea/",
-   "data": "2026-12-05",
-   "auto": true
-  },
-  {
-   "id": "c08b840108",
-   "titulo": "Francisco Pereira Lima Cunali – Odontológicos",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/francisco-pereira-lima-cunali-odontologicos/",
-   "data": "2026-12-05",
    "auto": true
   }
  ]
