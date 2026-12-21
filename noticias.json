@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T05:44:46-03:00",
+ "atualizado": "2026-12-21T15:51:17-03:00",
  "noticias": [
   {
    "id": "dc327be049",
@@ -108,6 +108,28 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/rotas-do-cafe-de-sao-paulo-ganham-duas-novas-atracoes/",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "c6e037452a",
+   "titulo": "Da Amazônia aos Andes: como fenômenos distantes favorecem a formação de tornados no Sul do Brasil",
+   "resumo": "",
+   "categoria": "Cultura, esporte e eventos",
+   "escopo": "Região",
+   "fonte": "g1 Campinas e região",
+   "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/21/da-amazonia-aos-andes-como-fenomenos-distantes-favorecem-a-formacao-de-tornados-no-sul-do-brasil.ghtml",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "44d42d576c",
+   "titulo": "Rota Mogiana prevê 967 mil veículos nas rodovias durante o Natal e o Ano Novo",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/rota-mogiana-preve-967-mil-veiculos-nas-rodovias-durante-o-natal-e-o-ano-novo/",
    "data": "2026-12-21",
    "auto": true
   },
@@ -856,28 +878,6 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/empresas/tumbpd/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "2a72e2d16d",
-   "titulo": "H R Farma",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/h-r-farma/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "4e2463e1aa",
-   "titulo": "Eletrocor Ltda",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/eletrocor-ltda/",
    "data": "2026-12-07",
    "auto": true
   }
