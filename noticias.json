@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-21T22:18:40-03:00",
+ "atualizado": "2026-12-22T05:44:24-03:00",
  "noticias": [
+  {
+   "id": "ae98ced644",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "07dfff7e0a",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "785eff7305",
+   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "b0c95973f3",
+   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-mococa-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "f88b0c3c05",
+   "titulo": "Previsão do tempo hoje para Itobi (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-itobi-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "26a88b8fde",
+   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-divinolandia-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "ebab1410bd",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-casa-branca-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "755fbfe673",
+   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-caconde-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "3f29757c51",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-aguai-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-22",
+   "auto": true
+  },
+  {
+   "id": "a4726ef741",
+   "titulo": "Festival Ilumina leva edição de janeiro a São Paulo e Mococa",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/festival-ilumina-leva-edicao-de-janeiro-a-sao-paulo-e-mococa/",
+   "data": "2026-12-22",
+   "auto": true
+  },
   {
    "id": "dc327be049",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
@@ -769,116 +879,6 @@
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-caconde-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
    "data": "2026-12-15",
-   "auto": true
-  },
-  {
-   "id": "4f4971bb8d",
-   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-aguai-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-15",
-   "auto": true
-  },
-  {
-   "id": "e9f535c20f",
-   "titulo": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/pedagio-da-sp-318-fica-mais-caro-a-partir-de-segunda-feira-no-interior-de-sp.ghtml",
-   "data": "2026-12-14",
-   "auto": true
-  },
-  {
-   "id": "bbff813b98",
-   "titulo": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/prefeitura-abre-concurso-com-46-vagas-e-salarios-de-ate-r-46-mil-no-interior-de-sp.ghtml",
-   "data": "2026-12-11",
-   "auto": true
-  },
-  {
-   "id": "98eb3bc3ca",
-   "titulo": "Corpo de jovem de 18 anos que salvou duas pessoas de afogamento é encontrado no Rio Capivari",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Região",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/corpo-de-jovem-de-18-anos-que-salvou-duas-pessoas-de-afogamento-e-encontrado-no-rio-capivari/",
-   "data": "2026-12-11",
-   "auto": true
-  },
-  {
-   "id": "75fda4442c",
-   "titulo": "Jazz, chorinho e rock: festival gratuito celebra música instrumental em Araraquara",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/10/jazz-chorinho-e-rock-festival-gratuito-celebra-musica-instrumental-em-araraquara.ghtml",
-   "data": "2026-12-10",
-   "auto": true
-  },
-  {
-   "id": "183c48f5c3",
-   "titulo": "GCM de Rio Pardo captura homem condenado a 15 anos de prisão no Centro após alerta da Muralha Paulista",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/gcm-de-rio-pardo-captura-homem-condenado-a-15-anos-de-prisao-no-centro-apos-alerta-da-muralha-paulista/",
-   "data": "2026-12-10",
-   "auto": true
-  },
-  {
-   "id": "00d949404a",
-   "titulo": "Brasileiro registra primeiras imagens do bagre-cego em ambiente natural, em caverna do Petar (SP)",
-   "resumo": "",
-   "categoria": "Cultura, esporte e eventos",
-   "escopo": "Região",
-   "fonte": "g1 Campinas e região",
-   "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/09/brasileiro-registra-primeiras-imagens-do-bagre-cego-em-ambiente-natural-em-caverna-do-petar-sp.ghtml",
-   "data": "2026-12-09",
-   "auto": true
-  },
-  {
-   "id": "4985440bbb",
-   "titulo": "Depois de breve trégua, chuva volta a ganhar intensidade nas regiões de Campinas e Piracicaba; veja previsão",
-   "resumo": "",
-   "categoria": "Cultura, esporte e eventos",
-   "escopo": "Região",
-   "fonte": "g1 Campinas e região",
-   "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/08/depois-de-breve-tregua-chuva-volta-a-ganhar-intensidade-nas-regioes-de-campinas-e-piracicaba.ghtml",
-   "data": "2026-12-08",
-   "auto": true
-  },
-  {
-   "id": "648fdbe70e",
-   "titulo": "Cidade do interior de SP registra 118 atendimentos por suspeita de sarna humana em uma semana",
-   "resumo": "",
-   "categoria": "Saúde e educação",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/08/cidade-do-interior-de-sp-registra-118-atendimentos-por-suspeita-de-sarna-humana-em-uma-semana.ghtml",
-   "data": "2026-12-08",
-   "auto": true
-  },
-  {
-   "id": "c043016cc0",
-   "titulo": "Neilda Transportes",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/neilda-transportes/",
-   "data": "2026-12-07",
    "auto": true
   }
  ]
