@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:51:17-03:00",
+ "atualizado": "2026-12-21T22:18:40-03:00",
  "noticias": [
   {
    "id": "dc327be049",
@@ -130,6 +130,17 @@
    "escopo": "Região",
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/rota-mogiana-preve-967-mil-veiculos-nas-rodovias-durante-o-natal-e-o-ano-novo/",
+   "data": "2026-12-21",
+   "auto": true
+  },
+  {
+   "id": "a294fcda00",
+   "titulo": "Corpo de mulher é encontrado enterrado em lavoura de café na zona rural de Manhuaçu",
+   "resumo": "",
+   "categoria": "Economia e emprego",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/corpo-de-mulher-e-encontrado-enterrado-em-lavoura-de-cafe-na-zona-rural-de-manhuacu/",
    "data": "2026-12-21",
    "auto": true
   },
@@ -867,17 +878,6 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/empresas/neilda-transportes/",
-   "data": "2026-12-07",
-   "auto": true
-  },
-  {
-   "id": "7f3eedf00f",
-   "titulo": "Tumbpd",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/empresas/tumbpd/",
    "data": "2026-12-07",
    "auto": true
   }
