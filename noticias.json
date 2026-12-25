@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T02:45:11-03:00",
+ "atualizado": "2026-12-25T10:32:21-03:00",
  "noticias": [
   {
    "id": "c82bc708ae",
@@ -97,6 +97,17 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aguai-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
+   "data": "2026-12-25",
+   "auto": true
+  },
+  {
+   "id": "f61d5067eb",
+   "titulo": "Previsão do tempo em Mococa: máxima de 34°C",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-maxima-de-34c/",
    "data": "2026-12-25",
    "auto": true
   },
@@ -867,17 +878,6 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
-   "data": "2026-12-18",
-   "auto": true
-  },
-  {
-   "id": "269d1deefd",
-   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
    "data": "2026-12-18",
    "auto": true
   }
