@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T15:53:53-03:00",
+ "atualizado": "2026-12-28T23:19:10-03:00",
  "noticias": [
   {
    "id": "f456157ee9",
@@ -108,6 +108,17 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/rota-do-cafe-de-sp-amplia-roteiro-com-fazendas-e-museus/",
+   "data": "2026-12-28",
+   "auto": true
+  },
+  {
+   "id": "87f7e12e5b",
+   "titulo": "Bombeiros auxiliam parto de emergência dentro de viatura em Ipatinga",
+   "resumo": "",
+   "categoria": "Saúde e educação",
+   "escopo": "Região",
+   "fonte": "Portal Rio Pardo",
+   "url": "https://portalriopardo.com.br/bombeiros-auxiliam-parto-de-emergencia-dentro-de-viatura-em-ipatinga/",
    "data": "2026-12-28",
    "auto": true
   },
@@ -867,17 +878,6 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aguai-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "08c254b9ee",
-   "titulo": "Rotas do Café de São Paulo ganham duas novas atrações",
-   "resumo": "",
-   "categoria": "Economia e emprego",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/rotas-do-cafe-de-sao-paulo-ganham-duas-novas-atracoes/",
    "data": "2026-12-21",
    "auto": true
   }
