@@ -1,6 +1,116 @@
 {
- "atualizado": "2026-12-28T23:19:10-03:00",
+ "atualizado": "2026-12-29T07:45:10-03:00",
  "noticias": [
+  {
+   "id": "1e6f45ec31",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "7a29161692",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "d7ac5f488e",
+   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "f147079e49",
+   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mococa-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "0a308b5b13",
+   "titulo": "Previsão do tempo hoje para Itobi (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-itobi-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "2f8168483a",
+   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-divinolandia-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "c397e292bd",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-casa-branca-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "7903d292ea",
+   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com algumas nuvens; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-caconde-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "fc1e25d24d",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aguai-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+   "data": "2026-12-29",
+   "auto": true
+  },
+  {
+   "id": "e968d18584",
+   "titulo": "Previsão do tempo em Mococa: máxima chega a 35°C",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "Encontra Mococa",
+   "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-maxima-chega-a-35c/",
+   "data": "2026-12-29",
+   "auto": true
+  },
   {
    "id": "f456157ee9",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
@@ -769,116 +879,6 @@
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-aguai-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "data": "2026-12-22",
-   "auto": true
-  },
-  {
-   "id": "a4726ef741",
-   "titulo": "Festival Ilumina leva edição de janeiro a São Paulo e Mococa",
-   "resumo": "",
-   "categoria": "Cidade e serviços",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/festival-ilumina-leva-edicao-de-janeiro-a-sao-paulo-e-mococa/",
-   "data": "2026-12-22",
-   "auto": true
-  },
-  {
-   "id": "dc327be049",
-   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "ce38eb2bdc",
-   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "4d2c905967",
-   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "6d0a4b7b2d",
-   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Mococa",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-mococa-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "44a0b5ed43",
-   "titulo": "Previsão do tempo hoje para Itobi (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itobi-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "d7e9d3493b",
-   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-divinolandia-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "34101550b4",
-   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-casa-branca-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "2ffd20c33f",
-   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-caconde-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "data": "2026-12-21",
-   "auto": true
-  },
-  {
-   "id": "3cc6061cb1",
-   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aguai-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "data": "2026-12-21",
    "auto": true
   }
  ]
