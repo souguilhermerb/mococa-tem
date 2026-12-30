@@ -1,6 +1,17 @@
 {
- "atualizado": "2026-12-30T04:49:21-03:00",
+ "atualizado": "2026-12-30T12:58:28-03:00",
  "noticias": [
+  {
+   "id": "c572070919",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-casa-branca-sp-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
+   "data": "2026-12-30",
+   "auto": true
+  },
   {
    "id": "1e6f45ec31",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; não chove",
@@ -867,17 +878,6 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-caconde-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-   "data": "2026-12-22",
-   "auto": true
-  },
-  {
-   "id": "3f29757c51",
-   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-aguai-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "data": "2026-12-22",
    "auto": true
   }
