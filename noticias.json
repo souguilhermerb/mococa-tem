@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T05:03:42-03:00",
+ "atualizado": "2027-01-01T13:35:07-03:00",
  "noticias": [
   {
    "id": "a1a107a6eb",
@@ -108,6 +108,17 @@
    "escopo": "Mococa",
    "fonte": "Encontra Mococa",
    "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-para-domingo-27/",
+   "data": "2027-01-01",
+   "auto": true
+  },
+  {
+   "id": "a4887e1286",
+   "titulo": "Mega da Virada: oito apostas do interior de SP acertam 5 números e quase levam os R$ 905 milhões",
+   "resumo": "",
+   "categoria": "Cidade e serviços",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2027/01/01/mega-da-virada-oito-apostas-do-interior-de-sp-acertam-5-numeros-e-quase-levam-os-r-905-milhoes.ghtml",
    "data": "2027-01-01",
    "auto": true
   },
@@ -868,17 +879,6 @@
    "fonte": "Portal Rio Pardo",
    "url": "https://portalriopardo.com.br/incendio-em-casa-de-repouso-deixa-14-idosos-mortos-na-noite-de-natal-em-santa-catarina/",
    "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "9d287afaf8",
-   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-tapiratiba-sp-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-   "data": "2026-12-24",
    "auto": true
   }
  ]
