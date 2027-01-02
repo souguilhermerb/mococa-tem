@@ -1,6 +1,105 @@
 {
- "atualizado": "2027-01-02T00:19:13-03:00",
+ "atualizado": "2027-01-02T08:17:59-03:00",
  "noticias": [
+  {
+   "id": "f02c3dd75e",
+   "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-tapiratiba-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "b73947f6a4",
+   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "6493a16a7a",
+   "titulo": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "8066ec77f6",
+   "titulo": "Previsão do tempo hoje para Mococa (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Mococa",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-mococa-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "5c937fe4ef",
+   "titulo": "Previsão do tempo hoje para Itobi (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itobi-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "1ebc8c8fd0",
+   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-divinolandia-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "370657f9c5",
+   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-casa-branca-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "30686ffe47",
+   "titulo": "Previsão do tempo hoje para Caconde (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-caconde-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
+  {
+   "id": "a79761080a",
+   "titulo": "Previsão do tempo hoje para Aguaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "resumo": "",
+   "categoria": "Utilidade pública",
+   "escopo": "Região",
+   "fonte": "g1 São Carlos e Araraquara",
+   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-aguai-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2027-01-02",
+   "auto": true
+  },
   {
    "id": "a1a107a6eb",
    "titulo": "Previsão do tempo hoje para Tapiratiba (SP): Sol com algumas nuvens; não chove",
@@ -779,105 +878,6 @@
    "escopo": "Região",
    "fonte": "g1 São Carlos e Araraquara",
    "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-sebastiao-da-grama-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-muitas-nuvens-a-tarde-e-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "7ff69a48ef",
-   "titulo": "Previsão do tempo hoje para São José do Rio Pardo (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-jose-do-rio-pardo-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "42eaed5174",
-   "titulo": "Previsão do tempo hoje para Mococa (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Mococa",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-mococa-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "709fd8b5da",
-   "titulo": "Previsão do tempo hoje para Itobi (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itobi-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "a4f52a764f",
-   "titulo": "Previsão do tempo hoje para Divinolândia (SP): Dia de sol, com nevoeiro ao amanhecer; muitas nuvens à tarde e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-divinolandia-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-muitas-nuvens-a-tarde-e-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "ed86647897",
-   "titulo": "Previsão do tempo hoje para Casa Branca (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-casa-branca-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "8907752e34",
-   "titulo": "Previsão do tempo hoje para Caconde (SP): Dia de sol, com nevoeiro ao amanhecer; muitas nuvens à tarde e à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-caconde-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-muitas-nuvens-a-tarde-e-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "0e39cc5e5a",
-   "titulo": "Previsão do tempo hoje para Aguaí (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Região",
-   "fonte": "g1 São Carlos e Araraquara",
-   "url": "https://g1.globo.com/sp/sao-carlos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aguai-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "f61d5067eb",
-   "titulo": "Previsão do tempo em Mococa: máxima de 34°C",
-   "resumo": "",
-   "categoria": "Utilidade pública",
-   "escopo": "Mococa",
-   "fonte": "Encontra Mococa",
-   "url": "https://www.encontramococa.com.br/previsao-do-tempo-em-mococa-maxima-de-34c/",
-   "data": "2026-12-25",
-   "auto": true
-  },
-  {
-   "id": "5166c24532",
-   "titulo": "Incêndio em casa de repouso deixa 14 idosos mortos na noite de Natal em Santa Catarina",
-   "resumo": "",
-   "categoria": "Prefeitura e política",
-   "escopo": "Região",
-   "fonte": "Portal Rio Pardo",
-   "url": "https://portalriopardo.com.br/incendio-em-casa-de-repouso-deixa-14-idosos-mortos-na-noite-de-natal-em-santa-catarina/",
    "data": "2026-12-25",
    "auto": true
   }
